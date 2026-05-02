@@ -1,0 +1,2 @@
+# GAN-Augmented-Deep-Learning-Framework-for-Automated-Detection-of-Coat-s-Disease
+Coats’ Disease is a rare retinal disorder characterized by abnormal development of blood vessels in the retina, leading to leakage of fluids, exudation, and potential vision loss. Early detection is critical for effective treatment; however, This creates a need for an automated, reliable, and scalable diagnostic support system.
